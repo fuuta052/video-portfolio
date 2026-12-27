@@ -1,0 +1,13 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / tooling
+.vscode/
+.idea/
+*.log
+
+# 動画・ポスター画像は公開サイトに必要なため、あえて追跡対象に含めています。
+# （GitHub Pages / Netlify / Cloudflare Pages はリポジトリから配信するため、
+#   除外すると公開後に動画が再生できなくなります）
